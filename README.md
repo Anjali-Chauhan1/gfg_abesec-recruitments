@@ -24,3 +24,4 @@ Click the **Fork** button (top-right of this page).
 ### 2. Clone the repo
 
 ### 3. Add Your Name
+Tamanna Thakur
